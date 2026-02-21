@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Transaction Anomaly Detection</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1 { color: #2c3e50; }
+        h2 { color: #34495e; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; }
+        .btn { display: inline-block; background: #3498db; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+        .btn:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+    <h1>Financial Transaction Anomaly Detection</h1>
+    <p>Using Unsupervised Machine Learning (Isolation Forest) to detect fraudulent transactions.</p>
+    
+    <h2>Project Overview</h2>
+    <p>This project implements an anomaly detection system tailored for financial transactions using the Isolation Forest algorithm. It identifies unusual patterns that may indicate fraudulent activity.</p>
+
+    <h3>Key Features</h3>
+    <ul>
+        <li><strong>Dataset Processing:</strong> Automatically handles missing values, encodes categorical variables, and scales numerical features.</li>
+        <li><strong>Anomaly Detection:</strong> Uses Isolation Forest to flag transactions based on deviation from normal patterns.</li>
+        <li><strong>Interactive Dashboard:</strong> A Streamlit-based interface for uploading data and visualizing anomalies.</li>
+        <li><strong>Risk Analysis:</strong> Reports risky sender and receiver accounts.</li>
+    </ul>
+
+    <h2>How to Run Locally</h2>
+    <ol>
+        <li>Clone the repository:
+            <br><code>git clone https://github.com/venkatapreethi06/anomaly_detection_in_financial_transactions.git</code>
+        </li>
+        <li>Install dependencies:
+            <br><code>pip install -r requirements.txt</code>
+        </li>
+        <li>Train the model:
+            <br><code>python main.py</code>
+        </li>
+        <li>Run the dashboard:
+            <br><code>streamlit run fraud_dashboard.py</code>
+        </li>
+    </ol>
+
+    <p><a href="https://github.com/venkatapreethi06/anomaly_detection_in_financial_transactions" class="btn">View Source Code on GitHub</a></p>
+    
+    <footer>
+        <hr>
+        <p><small>Project by venkatapreethi06 - Anomaly Detection in Financial Transactions</small></p>
+    </footer>
+</body>
+</html>
